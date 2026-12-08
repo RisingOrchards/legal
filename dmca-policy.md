@@ -1,19 +1,22 @@
 # DMCA Takedown Policy & Agent
 
-**Effective Date:** September 1, 2025
+**Effective Date:** December 8, 2026
 
-Rising Orchards LLC d/b/a IgorBox ("IgorBox") respects intellectual property rights and expects users to do the same. This policy explains how to send a DMCA notice and counter‑notice.
+Rising Orchards LLC d/b/a IgorBox ("IgorBox") accepts copyright notices and counter-notices under the Digital Millennium Copyright Act (DMCA) for material stored on, linked from, or otherwise made available through any IgorBox service. You may send a notice or counter-notice without an IgorBox account.
 
 ---
 
 ## 1. Designated DMCA Agent
 
-To report alleged copyright infringement, contact IgorBox’s Designated Agent:
+Send written notices and counter-notices to our designated agent by email or mail.
 
 **DMCA Agent**  
 Rising Orchards LLC d/b/a IgorBox  
 128 Orange Ave, Daytona Beach, FL 32114  
-Email: dmca@igorbox.com
+Telephone: +1 386-473-1375
+Email: [dmca@igorbox.com](mailto:dmca@igorbox.com)
+
+Service names and website addresses include IgorBox, IgorBox Studio, igorbox.com, and try.igorbox.com.
 
 ---
 
@@ -22,19 +25,19 @@ Email: dmca@igorbox.com
 Your notice must include:
 
 1. A physical or electronic signature of the copyright owner or authorized agent.
-2. Identification of the copyrighted work claimed to have been infringed, or a representative list if multiple works.
-3. Identification of the material claimed to be infringing and information reasonably sufficient to permit us to locate the material (e.g., URL, repository path, or product reference).
-4. Your contact information (name, address, telephone, and email).
+2. Identification of the copyrighted work, or a representative list of works if your notice covers multiple works on one site.
+3. Identification of the material you want removed or disabled and enough information for us to locate it. Give a direct URL if available. Otherwise, describe where and when you encountered the material and provide any identifying details, such as a file name or item ID.
+4. Contact details where we can reach you, including your name, mailing address, telephone number, and email address if available.
 5. A statement that you have a good‑faith belief that use of the material is not authorized by the copyright owner, its agent, or the law.
 6. A statement that the information in the notification is accurate, and under penalty of perjury, that you are authorized to act on behalf of the copyright owner.
 
-If your notice is incomplete, we may be unable to process it.
+If we can identify the work and the material and have a way to reach you, we will promptly contact you about missing information needed to process your notice.
 
 ---
 
 ## 3. Removal Process
 
-Upon receipt of a valid DMCA notice, IgorBox may remove or disable access to the allegedly infringing material and will notify the user who posted it. Repeat infringers’ accounts may be terminated.
+When we receive a notice that substantially meets the DMCA requirements, we will act expeditiously to remove or disable access to the identified material on our Services. We will take reasonable steps to notify the uploader promptly. If you uploaded as a guest and we have no way to reach you, you can contact the agent above, identify the upload, and submit a counter-notice under Section 4.
 
 ---
 
@@ -47,7 +50,7 @@ If you believe material was removed or disabled by mistake or misidentification,
 3. A statement under penalty of perjury that you have a good‑faith belief the material was removed or disabled as a result of mistake or misidentification.
 4. Your name, address, and telephone number, and a statement that you consent to the jurisdiction of the Federal District Court for your judicial district (or any district in which IgorBox may be found if outside the United States), and that you will accept service of process from the person who provided the original DMCA notice or an agent of such person.
 
-Upon receipt of a valid counter‑notice, we may restore the material unless the original complainant informs us within 10 business days that they have filed an action seeking a court order to restrain the user from engaging in infringing activity.
+When we receive a valid counter-notice, we will promptly send a copy, including the contact information it contains, to the person who sent the original notice. We will tell that person we intend to restore access after 10 business days. We will restore the material or access to it between 10 and 14 business days after receiving the counter-notice unless our agent first receives notice from the original complainant that they have filed a court action seeking to restrain the uploader from infringing the work through that material. Content may still be unavailable for a reason independent of the copyright notice, such as deletion by the uploader.
 
 ---
 
@@ -59,12 +62,12 @@ The DMCA requires that notices and counter‑notices include statements made und
 
 ## 6. Repeat Infringers
 
-In appropriate circumstances, IgorBox may terminate accounts of users who are repeat infringers.
+In appropriate circumstances, we terminate the accounts of subscribers and account holders who repeatedly infringe copyright. We may also restrict guest uploads or block access to the Services when we can identify repeat infringement by a guest. We accommodate and do not interfere with standard technical measures as defined in 17 U.S.C. § 512(i).
 
 ---
 
 ## 7. Contact
 
-Questions about this policy can be sent to dmca@igorbox.com.
+Send copyright questions to dmca@igorbox.com. For trademark, privacy, or other rights complaints, email help@igorbox.com with the location of the material, a description of your rights and concern, and your contact details.
 
 

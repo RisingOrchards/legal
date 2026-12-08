@@ -1,9 +1,9 @@
 # Terms and Conditions
 
-**Effective Date:** June 22, 2026
+**Effective Date:** December 8, 2026
 
 Welcome to **IgorBox.com** (“Website”), operated by **Rising Orchards LLC** (“Company,” “we,” “our,” “us”).  
-These Terms and Conditions (“Terms”) govern your access to and use of our website, products, services, and any associated hardware or software (collectively, “Services”).
+These Terms and Conditions (“Terms”) govern your access to and use of the websites, applications, products, and services we offer under the IgorBox name, including associated hardware and software (collectively, “Services”). They apply whether you use the Services with or without an account.
 
 By accessing or using our Services, you agree to be bound by these Terms. If you do not agree, you may not use our Services.
 
@@ -40,7 +40,37 @@ You must be at least **18 years old** or the legal age of majority in your juris
 - **Open-Source Software**: Certain IgorBox software is released under open-source licenses (e.g., MIT, GPL). Those licenses govern your rights for that software and are bundled with the open-source code.
 - **Proprietary Software**: Licensed under a paid, proprietary license. You may not copy, modify, decompile, reverse-engineer, or redistribute without written consent.
 - **Hardware Designs**: IgorBox hardware schematics, PCB layouts, and firmware are proprietary unless otherwise noted.
-- All trademarks, logos, and branding are property of Rising Orchards LLC.
+- Rising Orchards LLC owns the IgorBox trademarks, logos, and branding. Makers and other rights holders retain their rights in their own names, logos, and content.
+
+### 4.1 Your uploads and responsibilities
+
+“User Content” means any material you upload, create, submit, or share through the Services, including media, designs, and branding. You and your licensors retain ownership of your User Content.
+
+You are responsible for your User Content, even when you use it privately. You represent and warrant that you hold the rights and permissions needed for your use and the uses you authorize under these Terms. This includes rights in any third-party material you incorporate. Your User Content and those uses must respect copyrights, trademarks, patents, trade secrets, and rights of privacy and publicity. You are responsible for any royalties or license fees due. If you act for a business or another rights holder, you represent that you have authority to grant these permissions on its behalf.
+
+### 4.2 Permission to operate the Services
+
+You grant Rising Orchards LLC, doing business as IgorBox, a nonexclusive, worldwide, royalty-free license to store, copy, format, transmit, display, and perform your User Content as needed to provide the Services you use. We may authorize service providers acting on our behalf to carry out those tasks. If you share User Content, you authorize us to make it available to your intended audience for the uses you enable.
+
+This license lasts as long as needed to provide those features, including support for existing projects and remixes as described below. After removal, we may retain copies as required by law or until routine backups expire.
+
+### 4.3 Sharing and remixing designs
+
+When you share a design through the Services, you give the people you share it with a nonexclusive, worldwide, royalty-free license to view and use it as permitted by the way you share it. When you share it for remixing, that license also lets them copy, modify, or combine it with other material to create a new version (a “remix”). They may use the remix in their projects and share it for use or further remixing through the Services within the permissions and audience limits of the original design.
+
+The original rights holders retain their rights in material carried into a remix. As a remixer, you retain any rights you have in your own contributions. You are responsible under Section 4.1 for the material you add and for staying within the permissions granted for material you reuse. Preserve any required credits and license notices. Using another maker’s name or logo to suggest that they made or endorsed your remix requires their permission.
+
+If you stop sharing a design, new users can no longer obtain remix permission from the original submission. Users may continue using projects and remixes they lawfully created before withdrawal, and remixes already shared with permission may remain available to their authorized audience. These continuing uses remain subject to applicable law, these Terms, and our DMCA Takedown Policy.
+
+### 4.4 Maker names, logos, and promotional use
+
+When you submit your work or business profile for public display as a maker, you grant Rising Orchards LLC a nonexclusive, worldwide, royalty-free license to use the name and logo you supply with it and to reproduce, display, perform, and distribute that submission. We may use those materials to identify you, demonstrate your work, and promote IgorBox products and services in documentation, demonstrations, and marketing materials. We may authorize vendors acting on our behalf to make those uses and may crop, resize, or excerpt the materials for those purposes. We will avoid implying any endorsement beyond your participation.
+
+For a remix, the promotional license covers only material you have authority to license for that purpose. Promotional use of private submissions requires your separate permission. You may withdraw promotional permission by emailing help@igorbox.com and identifying the materials. We will stop new promotional uses and take down promotional copies we control within a reasonable time. Materials already distributed in print need not be recalled. Any separate written agreement with us that requires prior written consent for publicity controls.
+
+### 4.5 Content complaints and removal
+
+We may review, remove, or disable access to User Content and restrict uploads or access if we reasonably believe the content violates these Terms or another person's rights. Copyright owners and their representatives may request removal, and uploaders may contest a mistaken removal, under our [DMCA Takedown Policy](https://www.igorbox.com/dmca). We terminate repeat infringers’ accounts in appropriate circumstances. For other rights complaints, email help@igorbox.com with the location of the material, the right at issue, and a way to reach you.
 
 ---
 
@@ -150,6 +180,7 @@ By using the products, you assume all risks associated with such use, except to 
 - We do not guarantee uninterrupted operation, error-free performance, or compatibility with all systems.
 - To the maximum extent permitted by law, Rising Orchards disclaims all implied warranties for software and services, including but not limited to merchantability, fitness for a particular purpose, and non-infringement.
 - Hardware components are subject to the limited warranty explicitly provided in our Limited Hardware Warranty.
+- Makers are responsible for the accuracy, specifications, and safety of the component designs and instructions they submit. Listing a maker component does not certify its safety, compatibility, or rights clearance. Before connecting it to hardware, you are responsible for checking its ratings, wiring, and suitability for your installation.
 
 ---
 
@@ -172,6 +203,7 @@ To the fullest extent permitted by law:
 - We are not liable for indirect, incidental, special, punitive, or consequential damages, including but not limited to loss of profits, data, or business opportunity.
 - Our maximum total liability will not exceed the amount paid by you for the specific product or service giving rise to the claim.
 - Any limitation of liability applies on a per-claim basis and regardless of the number of claims or legal theories asserted.
+- Rising Orchards LLC, doing business as IgorBox, disclaims liability for claims or losses arising from User Content supplied by others, including infringement by an uploader or errors in a maker’s component design.
 
 ---
 
@@ -179,11 +211,13 @@ To the fullest extent permitted by law:
 
 You agree to indemnify and hold harmless Rising Orchards LLC from claims, damages, and expenses arising from your use of the Services or violation of these Terms.
 
+To the extent permitted by law, you will defend and indemnify Rising Orchards LLC, doing business as IgorBox, and its officers, employees, and agents against third-party claims, damages, and reasonable costs, including attorneys’ fees, arising from allegations that your User Content, or our use of it within the licenses you grant above, violates another person’s rights. We will give you prompt notice of the claim and reasonable cooperation in its defense. You may not settle a claim in a way that admits fault or imposes obligations on us without our written consent.
+
 ---
 
 ## 16. Termination
 
-We may suspend or terminate your access if you violate these Terms. Upon termination, your rights under any license will immediately end.
+We may suspend or terminate your access if you violate these Terms. Upon termination, licenses we granted you to use the Services end. Section 4 governs continuing uses of User Content.
 
 ---
 
@@ -200,7 +234,7 @@ Please read this section carefully. It affects your rights.
 - Any dispute, claim, or controversy arising out of or relating to these Terms or the Services will be resolved by binding arbitration on an individual basis, rather than in court, except that you and we may assert claims in small claims court if they qualify.
 - The Federal Arbitration Act and federal arbitration law apply to this agreement. Arbitration will be administered by a reputable arbitration provider under its applicable rules. The venue will be Florida, USA, unless otherwise required by law. Judgment on the award may be entered in any court with jurisdiction.
 - Class and representative actions are not permitted. YOU AND WE AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING.
-- Opt-Out: You may opt out of arbitration within 30 days of first accepting these Terms by sending a written notice to help@igorbox.com with subject line “Arbitration Opt-Out,” including your name and the email address associated with your account.
+- Opt-Out: You may opt out of arbitration within 30 days of first accepting these Terms by sending a written notice to help@igorbox.com with subject line “Arbitration Opt-Out,” including your name and the email address associated with your account. If you used the Services as a guest, provide an email address where we can reach you.
 
 ---
 
